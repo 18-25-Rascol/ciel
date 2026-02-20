@@ -1,0 +1,18 @@
+header, footer {
+background-color: #2b6cb0;
+color: white;
+text-align: center;
+padding: 40px;
+}
+nav a{
+    background-color: #2b6cb0;
+color: white;
+    
+padding: 40px;
+}
+
+form {
+    padding: 20px;
+max-width: 400px;
+margin: auto;
+}
